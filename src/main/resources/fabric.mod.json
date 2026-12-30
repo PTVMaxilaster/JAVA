@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "lagdoctor",
+  "version": "0.1.0",
+  "name": "LagDoctor",
+  "environment": "client",
+  "entrypoints": { "client": ["lagdoctor.LagDoctor"] },
+  "depends": { "minecraft": ">=26.4", "fabric-api": "*", "java": ">=25" }
+}
